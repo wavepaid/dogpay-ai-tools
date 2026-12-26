@@ -5,7 +5,7 @@ description: Use when integrating, debugging, or reviewing DogPay Scan Pay Open 
 
 # DogPay Scan Pay Open API
 
-Use the DogPay Docs MCP server (`https://docs.dogpay.com/mcp`) or `https://docs.dogpay.com/llms.txt` to inspect exact request and response schemas. This skill covers the mandatory integration sequence, state machines, and common pitfalls.
+Use `https://docs.dogpay.com/llms.txt` (and `.md` URLs below) to inspect exact request and response schemas. This skill covers the mandatory integration sequence, state machines, and common pitfalls.
 
 ## Official Sources
 
