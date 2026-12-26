@@ -15,6 +15,8 @@ Use this skill when the user asks to integrate, debug, or explain DogPay.
 - Authentication: https://docs.dogpay.com/docs/authentication-overview.md
 - Payment guide: https://docs.dogpay.com/docs/create-payment.md
 - Scan Pay guide: https://docs.dogpay.com/docs/scan-pay-open-api-integration-guide.md (see the `dogpay-scan-pay` skill for full QR payment rules)
+- Card Issuing (CaaS) guide: https://docs.dogpay.com/docs/card-product-and-preparation.md (see the `dogpay-caas` skill)
+- BaaS, VA, Payout V2 & FX guides: https://docs.dogpay.com/docs/payout-v2-integration-guide.md (see the `dogpay-baas` skill)
 - Webhook guide: https://docs.dogpay.com/docs/webhook-integration.md
 
 Before production launch, re-check the current docs. DogPay is a financial API and hosts, schemas, event names, and limits can change.
