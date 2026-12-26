@@ -1,7 +1,7 @@
 {
   "name": "dogpay",
-  "version": "0.1.2",
-  "description": "Build DogPay payment, webhook, wallet, card, and virtual-account integrations with Codex.",
+  "version": "0.1.3",
+  "description": "Build DogPay payment, Scan Pay QR, webhook, wallet, card, and virtual-account integrations with Codex.",
   "author": {
     "name": "DogPay"
   },
@@ -11,6 +11,8 @@
   "keywords": [
     "dogpay",
     "payments",
+    "scan-pay",
+    "qr-payments",
     "crypto",
     "webhooks",
     "cards",

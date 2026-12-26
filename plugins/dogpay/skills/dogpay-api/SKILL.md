@@ -10,10 +10,12 @@ Use this skill when the user asks to integrate, debug, or explain DogPay.
 ## Official Sources
 
 - Docs home: https://docs.dogpay.com/
+- Hosted Docs MCP: https://docs.dogpay.com/mcp
 - AI index: https://docs.dogpay.com/llms.txt
 - Quick start: https://docs.dogpay.com/docs/quick-start.md
 - Authentication: https://docs.dogpay.com/docs/authentication-overview.md
 - Payment guide: https://docs.dogpay.com/docs/create-payment.md
+- Scan Pay guide: https://docs.dogpay.com/docs/scan-pay-open-api-integration-guide.md (see the `dogpay-scan-pay` skill for full QR payment rules)
 - Webhook guide: https://docs.dogpay.com/docs/webhook-integration.md
 
 Before production launch, re-check the current docs. DogPay is a financial API and hosts, schemas, event names, and limits can change.
