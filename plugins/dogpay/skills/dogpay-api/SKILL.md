@@ -10,7 +10,6 @@ Use this skill when the user asks to integrate, debug, or explain DogPay.
 ## Official Sources
 
 - Docs home: https://docs.dogpay.com/
-- Hosted Docs MCP: https://docs.dogpay.com/mcp
 - AI index: https://docs.dogpay.com/llms.txt
 - Quick start: https://docs.dogpay.com/docs/quick-start.md
 - Authentication: https://docs.dogpay.com/docs/authentication-overview.md
