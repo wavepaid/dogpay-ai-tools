@@ -1,5 +1,9 @@
 {
   "mcpServers": {
+    "dogpay-docs": {
+      "type": "http",
+      "url": "https://docs.dogpay.com/mcp"
+    },
     "dogpay": {
       "command": "npx",
       "args": [
